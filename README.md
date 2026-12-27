@@ -1,6 +1,6 @@
 # A Lean proof of a negative three-bidder allocation formula
 
-The proposed three-bidder allocation formula becomes negative for sufficiently small positive c under the hypotheses of Theorem 3. For strictly increasing, integrable k, the limiting integral weights k by 1 − 2s/a. Its negative half outweighs its positive half. Corollary 3b gives an upper bound of −10⁻³⁵ at a = 10⁻¹⁷ and c = 10⁻³⁵ under additional numerical assumptions. The recorded Lean check passed for five statements. The proof was written and checked by AI agents; no person has reviewed it.
+The proposed three-bidder allocation formula becomes negative for sufficiently small positive c under the hypotheses of Theorem 3. For strictly increasing, integrable k, the limiting integral weights k by 1 − 2s/a. Its negative half outweighs its positive half. Corollary 3b gives an upper bound of −10⁻³⁵ at a = 10⁻¹⁷ and c = 10⁻³⁵ under additional numerical assumptions. The archived answer reports that all five statements passed Lean, and the original build log is unavailable. The proof was written and checked by AI agents; no person has reviewed it.
 
 ## How to check it
 
